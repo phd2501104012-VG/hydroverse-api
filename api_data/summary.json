@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-05-29T20:01:57.100760Z",
+  "district_count": 51,
+  "data_source": "ERA5 reanalysis + IMD + CHIRPS + MODIS (preprocessed)",
+  "models": "XGBoost + LSTM Ensemble",
+  "resolution": "0.25\u00b0",
+  "horizon": "90 days"
+}
